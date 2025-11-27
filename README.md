@@ -1,2 +1,3 @@
 # Jaysoft-laundry-management-system
- The current system requires numerous paper forms, riod, customers details and dealings in service rendered, also our products package waiting list. All of this information must be managed in an efficient and cost wise fashion so that the organization resources may be effectively utilized.
+The Jaysoft Laundry firm is using a manual system in its management. Registration of customers are done through a recorded in a customer record book. This is faced with errors, incompleteness, and insufficient data for analysis. Information regarding services of the Jaysoft Laundry is still in black and white which is not properly organized and managed. From the staffs to customer bills, supplies records, inventories are recorded in a book but further operations are not being properly handled. As a result, it is difficult in processing, updating and managing
+
